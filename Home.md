@@ -31,7 +31,6 @@ return `${element.firstName} ${element.lastName};`
 console.log(userFullnames);
 
 ***
-
 # filter
 
 
